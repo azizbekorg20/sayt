@@ -1,0 +1,74 @@
+<svg width="100%" viewBox="0 0 690 910" xmlns="http://www.w3.org/2000/svg" role="img" style="">
+<title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Almaz Servis reklama afishasi</title>
+<desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">O'yin ichi valyutasi (almaz) to'ldirish xizmati uchun reklama afishasi, narx variantlari va murojaat ma'lumotlari bilan.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#150804"/>
+<stop offset="100%" stop-color="#2C0F08"/>
+</linearGradient>
+<linearGradient id="gemA" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#FCDE5A"/>
+<stop offset="50%" stop-color="#E24B4A"/>
+<stop offset="100%" stop-color="#791F1F"/>
+</linearGradient>
+<linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#E24B4A"/>
+<stop offset="100%" stop-color="#A32D2D"/>
+</linearGradient>
+</defs>
+
+<rect x="0" y="0" width="680" height="900" fill="url(#bg)" style="stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+
+<path d="M0 150 L120 140 L90 160 L160 150" stroke="#E24B4A" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round" style="fill:none;stroke:rgb(226, 75, 74);color:rgb(11, 11, 11);stroke-width:3px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.4;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<path d="M680 200 L560 190 L590 210 L520 200" stroke="#E24B4A" stroke-width="3" fill="none" opacity="0.4" stroke-linecap="round" style="fill:none;stroke:rgb(226, 75, 74);color:rgb(11, 11, 11);stroke-width:3px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.4;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<path d="M0 260 L100 252 L75 268 L140 260" stroke="#E24B4A" stroke-width="2" fill="none" opacity="0.3" stroke-linecap="round" style="fill:none;stroke:rgb(226, 75, 74);color:rgb(11, 11, 11);stroke-width:2px;stroke-linecap:round;stroke-linejoin:miter;opacity:0.3;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+
+<text x="340" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="900" fill="#F09595" letter-spacing="3" style="fill:rgb(240, 149, 149);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:42px;font-weight:900;text-anchor:middle;dominant-baseline:auto">ALMAZ SERVIS</text>
+<text x="340" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="5" fill="#EF9F27" style="fill:rgb(239, 159, 39);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:16px;font-weight:400;text-anchor:middle;dominant-baseline:auto">FREE FIRE UCHUN TEZKOR TO'LDIRISH</text>
+
+
+<polygon points="340,150 430,230 400,240 460,315 340,430 220,315 280,240 250,230" fill="#2C2C2A" stroke="#150804" stroke-width="2" style="fill:rgb(44, 44, 42);stroke:rgb(21, 8, 4);color:rgb(11, 11, 11);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="340,150 400,240 340,280 280,240" fill="url(#gemA)" style="stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="280,240 340,280 340,430 220,315 260,270" fill="#791F1F" opacity="0.85" style="fill:rgb(121, 31, 31);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.85;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="400,240 460,315 340,430 340,280" fill="#4A1B0C" opacity="0.85" style="fill:rgb(74, 27, 12);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.85;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<polygon points="305,200 325,200 300,265 280,265" fill="#FCDE5A" opacity="0.85" style="fill:rgb(252, 222, 90);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.85;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+
+
+<g style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+<rect x="60" y="480" width="260" height="100" rx="14" fill="#2C0F08" stroke="#791F1F" stroke-width="1.5" style="fill:rgb(44, 15, 8);stroke:rgb(121, 31, 31);color:rgb(11, 11, 11);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<text x="90" y="525" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FCDE5A" style="fill:rgb(252, 222, 90);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:26px;font-weight:700;text-anchor:start;dominant-baseline:auto">100 💎</text>
+<text x="90" y="558" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:start;dominant-baseline:auto">Tezkor yetkazish</text>
+<text x="290" y="540" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:22px;font-weight:700;text-anchor:end;dominant-baseline:auto">15 000 so'm</text>
+</g>
+
+<g style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+<rect x="360" y="480" width="260" height="100" rx="14" fill="#2C0F08" stroke="#791F1F" stroke-width="1.5" style="fill:rgb(44, 15, 8);stroke:rgb(121, 31, 31);color:rgb(11, 11, 11);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<text x="390" y="525" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FCDE5A" style="fill:rgb(252, 222, 90);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:26px;font-weight:700;text-anchor:start;dominant-baseline:auto">310 💎</text>
+<text x="390" y="558" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:start;dominant-baseline:auto">Eng ko'p sotilgan</text>
+<text x="590" y="540" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:22px;font-weight:700;text-anchor:end;dominant-baseline:auto">45 000 so'm</text>
+</g>
+
+<g style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+<rect x="60" y="600" width="260" height="100" rx="14" fill="#2C0F08" stroke="#791F1F" stroke-width="1.5" style="fill:rgb(44, 15, 8);stroke:rgb(121, 31, 31);color:rgb(11, 11, 11);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<text x="90" y="645" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FCDE5A" style="fill:rgb(252, 222, 90);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:26px;font-weight:700;text-anchor:start;dominant-baseline:auto">520 💎</text>
+<text x="90" y="678" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:start;dominant-baseline:auto">Qulay narx</text>
+<text x="290" y="660" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:22px;font-weight:700;text-anchor:end;dominant-baseline:auto">72 000 so'm</text>
+</g>
+
+<g style="fill:rgb(0, 0, 0);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+<rect x="360" y="600" width="260" height="100" rx="14" fill="#2C0F08" stroke="#791F1F" stroke-width="1.5" style="fill:rgb(44, 15, 8);stroke:rgb(121, 31, 31);color:rgb(11, 11, 11);stroke-width:1.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<text x="390" y="645" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#FCDE5A" style="fill:rgb(252, 222, 90);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:26px;font-weight:700;text-anchor:start;dominant-baseline:auto">1060 💎</text>
+<text x="390" y="678" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:start;dominant-baseline:auto">Maksimal foyda</text>
+<text x="590" y="660" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:22px;font-weight:700;text-anchor:end;dominant-baseline:auto">138 000 so'm</text>
+</g>
+
+
+<rect x="140" y="740" width="400" height="70" rx="35" fill="url(#btn)" style="stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:anthropic-sans, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+<text x="340" y="784" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="1" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:24px;font-weight:800;text-anchor:middle;dominant-baseline:auto">HOZIR BUYURTMA BERING</text>
+
+
+<text x="340" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:middle;dominant-baseline:auto">5 daqiqada yetkazib berish · 24/7 ishlaydi</text>
+<text x="340" y="875" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#F0997B" style="fill:rgb(240, 153, 123);stroke:none;color:rgb(11, 11, 11);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Arial, sans-serif;font-size:15px;font-weight:400;text-anchor:middle;dominant-baseline:auto">@almazservis_bot</text>
+</svg>
